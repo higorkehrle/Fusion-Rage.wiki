@@ -11,5 +11,5 @@ Me chamo Higor, tenho 20 anos e estou no 3º semestre do curso de Sistemas de in
 Meu nome é Murilo, tenho 19 anos e estou no terceiro semestre de Sistemas de Informação. Gosto de trabalhar em grupo, porque assim conhecemos melhor as pessoas, ao mesmo tempo que aumenta a produtividade de todos. Gosto muito de tecnologia em geral, principalmente na área de programação, pois é a que eu mais tenho experiência por já ter feito anteriormente um curso técnico.
 
 Vídeo sobre o cenário de negócio:
-![](https://user-images.githubusercontent.com/80229707/111718211-47423700-8838-11eb-9e2e-1355e2d0f2ab.mp4)
+https://user-images.githubusercontent.com/80229707/111718211-47423700-8838-11eb-9e2e-1355e2d0f2ab.mp4
 
