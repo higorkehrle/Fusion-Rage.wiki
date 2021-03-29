@@ -1,6 +1,6 @@
-Seja bem vindo a Fusion Rage!
+### Seja bem vindo a Fusion Rage!
 
- Nesse tempo de pandemia compras online estão em alta, e com as academias fechadas, acabou dificultando muito na saúde das pessoas, então criamos a Fusion Rage, um Marketplace onde permite vendedores se conectarem com compradores, oferecendo um catalogo de suplementações completas, sendo produtos produtos ricos em proteína, carboidratos, vitaminas e etc. Tendo em vista ajudar a população com uma plataforma unificada e direcionada com preços competitivos.
+&nbsp Nesse tempo de pandemia compras online estão em alta, e com as academias fechadas, acabou dificultando muito na saúde das pessoas, então criamos a Fusion Rage, um Marketplace onde permite vendedores se conectarem com compradores, oferecendo um catalogo de suplementações completas, sendo produtos produtos ricos em proteína, carboidratos, vitaminas e etc. Tendo em vista ajudar a população com uma plataforma unificada e direcionada com preços competitivos.
 
 Integrantes:
 <ul>
