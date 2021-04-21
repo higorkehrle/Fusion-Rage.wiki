@@ -1,6 +1,6 @@
 ### Modelo de Negócios
 
-https://user-images.githubusercontent.com/80229707/115489861-4fc0cf80-a233-11eb-9280-799feb968b45.png
+![](https://user-images.githubusercontent.com/80229707/115489861-4fc0cf80-a233-11eb-9280-799feb968b45.png)
 
 --------------------------------------------------------------------------------------------------------------
 
