@@ -1,2 +1,2 @@
 ## Casos de uso
-![](https://user-images.githubusercontent.com/80229707/118422700-1ba5c680-b69a-11eb-84d2-63a1b78f139c.png )
+![](https://user-images.githubusercontent.com/80229707/120126768-ba025380-c193-11eb-8d51-e95f2a2d0712.jpg )
